@@ -1,11 +1,11 @@
 {
   "anchors": {
-    "week_start": "2026-11-23",
-    "week_end": "2026-11-27",
-    "prev_week_end": "2026-11-20",
-    "month_anchor": "2026-10-27"
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-04",
+    "prev_week_end": "2026-11-27",
+    "month_anchor": "2026-11-04"
   },
-  "generated_at_utc": "2026-11-29T04:49:22Z",
+  "generated_at_utc": "2026-12-06T05:01:39Z",
   "source": "Federal Reserve Bank of St. Louis (FRED), keyless CSV endpoint",
   "note": "한국은행 기준금리는 ECOS API 키 발급 후 phase 2에서 추가 예정",
   "series": {
@@ -13,55 +13,55 @@
       "name": "UST10Y",
       "series_id": "DGS10",
       "latest": {
-        "date": "2026-11-25",
-        "value": 4.85
+        "date": "2026-12-03",
+        "value": 5.08
       },
       "week_ago": {
-        "date": "2026-11-20",
-        "value": 4.92
+        "date": "2026-11-27",
+        "value": 4.94
       },
       "month_ago": {
-        "date": "2026-10-27",
-        "value": 4.99
+        "date": "2026-11-04",
+        "value": 4.9
       },
-      "pp_1w": -0.07,
-      "pp_1m": -0.14,
-      "week_obs_days": 3,
-      "lag_days": 2
+      "pp_1w": 0.14,
+      "pp_1m": 0.18,
+      "week_obs_days": 4,
+      "lag_days": 1
     },
     "UST2Y": {
       "name": "UST2Y",
       "series_id": "DGS2",
       "latest": {
-        "date": "2026-11-25",
-        "value": 4.61
+        "date": "2026-12-03",
+        "value": 4.86
       },
       "week_ago": {
-        "date": "2026-11-20",
-        "value": 4.63
+        "date": "2026-11-27",
+        "value": 4.69
       },
       "month_ago": {
-        "date": "2026-10-27",
-        "value": 4.7
+        "date": "2026-11-04",
+        "value": 4.58
       },
-      "pp_1w": -0.02,
-      "pp_1m": -0.09,
-      "week_obs_days": 3,
-      "lag_days": 2
+      "pp_1w": 0.17,
+      "pp_1m": 0.28,
+      "week_obs_days": 4,
+      "lag_days": 1
     },
     "FED_TARGET_UPPER": {
       "name": "FED_TARGET_UPPER",
       "series_id": "DFEDTARU",
       "latest": {
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "value": 4.0
       },
       "week_ago": {
-        "date": "2026-11-20",
+        "date": "2026-11-27",
         "value": 4.0
       },
       "month_ago": {
-        "date": "2026-10-27",
+        "date": "2026-11-04",
         "value": 4.0
       },
       "pp_1w": 0.0,
@@ -73,15 +73,15 @@
       "name": "FED_TARGET_LOWER",
       "series_id": "DFEDTARL",
       "latest": {
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "value": 3.75
       },
       "week_ago": {
-        "date": "2026-11-20",
+        "date": "2026-11-27",
         "value": 3.75
       },
       "month_ago": {
-        "date": "2026-10-27",
+        "date": "2026-11-04",
         "value": 3.75
       },
       "pp_1w": 0.0,
