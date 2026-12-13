@@ -1,30 +1,30 @@
 {
-  "generated_at_utc": "2026-12-06T05:01:36Z",
+  "generated_at_utc": "2026-12-13T10:58:38Z",
   "method": "v2 calendar anchors: latest<=week_end(Fri), week_ago<=prev Fri, month_ago<=week_end-1month",
   "anchors": {
-    "week_start": "2026-11-30",
-    "week_end": "2026-12-04",
-    "prev_week_end": "2026-11-27",
-    "month_anchor": "2026-11-04"
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-11",
+    "prev_week_end": "2026-12-04",
+    "month_anchor": "2026-11-11"
   },
   "assets": {
     "KOSPI": {
       "name": "KOSPI",
       "ticker": "^KS11",
       "latest": {
+        "date": "2026-12-11",
+        "close": 5064.319824
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 5241.549805
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 4915.680176
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 5683.799805
+        "date": "2026-11-11",
+        "close": 5375.359863
       },
-      "pct_1w": 6.6292,
-      "pct_1m": -7.7809,
+      "pct_1w": -3.3813,
+      "pct_1m": -5.7864,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -32,19 +32,19 @@
       "name": "KOSDAQ",
       "ticker": "^KQ11",
       "latest": {
+        "date": "2026-12-11",
+        "close": 707.880005
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 711.390015
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 708.98999
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 714.950012
+        "date": "2026-11-11",
+        "close": 705.099976
       },
-      "pct_1w": 0.3385,
-      "pct_1m": -0.4979,
+      "pct_1w": -0.4934,
+      "pct_1m": 0.3943,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -52,19 +52,19 @@
       "name": "SP500",
       "ticker": "^GSPC",
       "latest": {
+        "date": "2026-12-11",
+        "close": 7066.169922
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 7297.069824
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 7297.490234
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 7688.620117
+        "date": "2026-11-11",
+        "close": 7619.379883
       },
-      "pct_1w": -0.0058,
-      "pct_1m": -5.0926,
+      "pct_1w": -3.1643,
+      "pct_1m": -7.2606,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -72,19 +72,19 @@
       "name": "NASDAQ",
       "ticker": "^IXIC",
       "latest": {
+        "date": "2026-12-11",
+        "close": 23587.960938
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 24186.779297
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 24129.5
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 25736.509766
+        "date": "2026-11-11",
+        "close": 25466.189453
       },
-      "pct_1w": 0.2374,
-      "pct_1m": -6.0215,
+      "pct_1w": -2.4758,
+      "pct_1m": -7.3754,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -92,19 +92,19 @@
       "name": "DOW",
       "ticker": "^DJI",
       "latest": {
+        "date": "2026-12-11",
+        "close": 48993.878906
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 50760.789062
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 50774.941406
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 53356.121094
+        "date": "2026-11-11",
+        "close": 52486.488281
       },
-      "pct_1w": -0.0279,
-      "pct_1m": -4.8642,
+      "pct_1w": -3.4809,
+      "pct_1m": -6.6543,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -112,19 +112,19 @@
       "name": "USDKRW",
       "ticker": "KRW=X",
       "latest": {
+        "date": "2026-12-11",
+        "close": 1325.910034
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 1316.390015
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 1343.530029
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 1342.900024
+        "date": "2026-11-11",
+        "close": 1341.910034
       },
-      "pct_1w": -2.0201,
-      "pct_1m": -1.9741,
+      "pct_1w": 0.7232,
+      "pct_1m": -1.1923,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -132,19 +132,19 @@
       "name": "WTI",
       "ticker": "CL=F",
       "latest": {
+        "date": "2026-12-11",
+        "close": 77.199997
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 83.150002
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 83.080002
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 88.120003
+        "date": "2026-11-11",
+        "close": 86.529999
       },
-      "pct_1w": 0.0843,
-      "pct_1m": -5.64,
+      "pct_1w": -7.1557,
+      "pct_1m": -10.7824,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -152,19 +152,19 @@
       "name": "BRENT",
       "ticker": "BZ=F",
       "latest": {
+        "date": "2026-12-11",
+        "close": 83.040001
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 91.629997
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 95.440002
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 94.620003
+        "date": "2026-11-11",
+        "close": 92.760002
       },
-      "pct_1w": -3.992,
-      "pct_1m": -3.16,
+      "pct_1w": -9.3747,
+      "pct_1m": -10.4787,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -172,19 +172,19 @@
       "name": "GOLD",
       "ticker": "GC=F",
       "latest": {
+        "date": "2026-12-11",
+        "close": 3743.699951
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 3783.300049
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 3639.600098
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 4073.0
+        "date": "2026-11-11",
+        "close": 4000.5
       },
-      "pct_1w": 3.9482,
-      "pct_1m": -7.1127,
+      "pct_1w": -1.0467,
+      "pct_1m": -6.4192,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -192,19 +192,19 @@
       "name": "BTC-USD",
       "ticker": "BTC-USD",
       "latest": {
+        "date": "2026-12-11",
+        "close": 46930.445312
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 45358.289062
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 59866.371094
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 80405.289062
+        "date": "2026-11-11",
+        "close": 73964.46875
       },
-      "pct_1w": -24.2341,
-      "pct_1m": -43.5879,
+      "pct_1w": 3.4661,
+      "pct_1m": -36.55,
       "week_trading_days": 7,
       "lag_days": 0
     }
@@ -214,19 +214,19 @@
       "name": "EWY",
       "ticker": "EWY",
       "latest": {
+        "date": "2026-12-11",
+        "close": 142.389999
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 148.080002
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 135.860001
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 152.119995
+        "date": "2026-11-11",
+        "close": 147.809998
       },
-      "pct_1w": 8.9946,
-      "pct_1m": -2.6558,
+      "pct_1w": -3.8425,
+      "pct_1m": -3.6669,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -234,19 +234,19 @@
       "name": "SOX",
       "ticker": "^SOX",
       "latest": {
+        "date": "2026-12-11",
+        "close": 9167.839844
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 9362.480469
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 9186.709961
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 10268.650391
+        "date": "2026-11-11",
+        "close": 10564.110352
       },
-      "pct_1w": 1.9133,
-      "pct_1m": -8.8246,
+      "pct_1w": -2.0789,
+      "pct_1m": -13.2171,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -254,19 +254,19 @@
       "name": "SAMSUNG",
       "ticker": "005930.KS",
       "latest": {
+        "date": "2026-12-11",
+        "close": 175900.0
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 188800.0
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 179100.0
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 218000.0
+        "date": "2026-11-11",
+        "close": 206000.0
       },
-      "pct_1w": 5.416,
-      "pct_1m": -13.3945,
+      "pct_1w": -6.8326,
+      "pct_1m": -14.6117,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -274,19 +274,19 @@
       "name": "SKHYNIX",
       "ticker": "000660.KS",
       "latest": {
+        "date": "2026-12-11",
+        "close": 1165000.0
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 1253000.0
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 1110000.0
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 1396000.0
+        "date": "2026-11-11",
+        "close": 1277000.0
       },
-      "pct_1w": 12.8829,
-      "pct_1m": -10.2436,
+      "pct_1w": -7.0231,
+      "pct_1m": -8.7706,
       "week_trading_days": 5,
       "lag_days": 0
     },
@@ -294,19 +294,19 @@
       "name": "TSM",
       "ticker": "TSM",
       "latest": {
+        "date": "2026-12-11",
+        "close": 330.970001
+      },
+      "week_ago": {
         "date": "2026-12-04",
         "close": 358.410004
       },
-      "week_ago": {
-        "date": "2026-11-27",
-        "close": 353.339996
-      },
       "month_ago": {
-        "date": "2026-11-04",
-        "close": 395.75
+        "date": "2026-11-11",
+        "close": 413.350006
       },
-      "pct_1w": 1.4349,
-      "pct_1m": -9.4352,
+      "pct_1w": -7.656,
+      "pct_1m": -19.9298,
       "week_trading_days": 5,
       "lag_days": 0
     }
@@ -314,79 +314,79 @@
   "derived": {
     "KOSPI_USD": {
       "latest": {
+        "index_date": "2026-12-11",
+        "fx_date": "2026-12-11",
+        "usd_value": 3.819505
+      },
+      "week_ago": {
         "index_date": "2026-12-04",
         "fx_date": "2026-12-04",
         "usd_value": 3.981761
       },
-      "week_ago": {
-        "index_date": "2026-11-27",
-        "fx_date": "2026-11-27",
-        "usd_value": 3.65878
-      },
       "month_ago": {
-        "index_date": "2026-11-04",
-        "fx_date": "2026-11-04",
-        "usd_value": 4.232482
+        "index_date": "2026-11-11",
+        "fx_date": "2026-11-11",
+        "usd_value": 4.005753
       },
-      "pct_1w_usd": 8.8276,
-      "pct_1m_usd": -5.9237
+      "pct_1w_usd": -4.075,
+      "pct_1m_usd": -4.6495
     },
     "KOSDAQ_USD": {
       "latest": {
+        "index_date": "2026-12-11",
+        "fx_date": "2026-12-11",
+        "usd_value": 0.533882
+      },
+      "week_ago": {
         "index_date": "2026-12-04",
         "fx_date": "2026-12-04",
         "usd_value": 0.54041
       },
-      "week_ago": {
-        "index_date": "2026-11-27",
-        "fx_date": "2026-11-27",
-        "usd_value": 0.527707
-      },
       "month_ago": {
-        "index_date": "2026-11-04",
-        "fx_date": "2026-11-04",
-        "usd_value": 0.532393
+        "index_date": "2026-11-11",
+        "fx_date": "2026-11-11",
+        "usd_value": 0.525445
       },
-      "pct_1w_usd": 2.4072,
-      "pct_1m_usd": 1.5058
+      "pct_1w_usd": -1.208,
+      "pct_1m_usd": 1.6057
     },
     "SAMSUNG_USD": {
       "latest": {
+        "index_date": "2026-12-11",
+        "fx_date": "2026-12-11",
+        "usd_value": 132.663601
+      },
+      "week_ago": {
         "index_date": "2026-12-04",
         "fx_date": "2026-12-04",
         "usd_value": 143.42254
       },
-      "week_ago": {
-        "index_date": "2026-11-27",
-        "fx_date": "2026-11-27",
-        "usd_value": 133.305543
-      },
       "month_ago": {
-        "index_date": "2026-11-04",
-        "fx_date": "2026-11-04",
-        "usd_value": 162.335242
+        "index_date": "2026-11-11",
+        "fx_date": "2026-11-11",
+        "usd_value": 153.512527
       },
-      "pct_1w_usd": 7.5893,
-      "pct_1m_usd": -11.6504
+      "pct_1w_usd": -7.5016,
+      "pct_1m_usd": -13.5813
     },
     "SKHYNIX_USD": {
       "latest": {
+        "index_date": "2026-12-11",
+        "fx_date": "2026-12-11",
+        "usd_value": 878.641816
+      },
+      "week_ago": {
         "index_date": "2026-12-04",
         "fx_date": "2026-12-04",
         "usd_value": 951.845567
       },
-      "week_ago": {
-        "index_date": "2026-11-27",
-        "fx_date": "2026-11-27",
-        "usd_value": 826.181757
-      },
       "month_ago": {
-        "index_date": "2026-11-04",
-        "fx_date": "2026-11-04",
-        "usd_value": 1039.541273
+        "index_date": "2026-11-11",
+        "fx_date": "2026-11-11",
+        "usd_value": 951.628625
       },
-      "pct_1w_usd": 15.2102,
-      "pct_1m_usd": -8.436
+      "pct_1w_usd": -7.6907,
+      "pct_1m_usd": -7.6697
     }
   },
   "errors": []
